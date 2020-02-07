@@ -1,5 +1,6 @@
 Welcome to the ravenshield-chat wiki!
 
+
 <p align="center">
   <a href="https://ravenshield.nordicenergy.app">
   <img height="200px" src="docs/images/logo2.png">
@@ -8,15 +9,14 @@ Welcome to the ravenshield-chat wiki!
 </p>
 <h4 align="center">Chat and send Bitcoin and Nordic Energy tokens without internet connection.</h4>
 <p align="center">
-  <a href="https://ravenshield.nordicenergy.io/">Project Website</a> |
-  <a href="https://ravenshield.nordicenergy.io/donate">Donate</a> |
+  <a href="https://ravenshield.app/">Project Website</a> |
+  <a href="https://donate.ravenshield.app/donate">Donate</a> |
   <a href="https://github.com/sponsors/rdymac">Sponsor</a> |
-  <a href="https://nordicenergy.app/buy">Buy</a>
+  <a href="https://nordicenergy.app/buy">ICO Token Sale</a>
 </p>
 
 
-
-The Blockchain based mobile application for the RavenShield. The aim is to build an app for communication using text messages, images, documents or voice notes, and also for broadcasting offline signed Nordic Energy tokens and cryptocurrency transactions.
+The Blockchain based mobile application for the RavenShield. The aim is to build an app for communication using text messages, images, documents or voice notes, and also for broadcasting offline signed Nordic Energy tokens, bitcoin and other cryptocurrency transactions.
 
 
 ### About RavenShield
@@ -53,7 +53,7 @@ Sponsored by Nordic Energy
 
 #### Donations platform
 
-Nordic Energy / Group may make donations to non-profit organizations from donations made by the General Meeting. The Board of Directors of the company decides on donations.
+Nordic Energy / Green Ventures Group may make donations to non-profit organizations from donations made by the General Meeting. The Board of Directors of the company decides on donations.
 
 At the moment we support eg. environmental development activities and all tokens sold are donated to charity fundraising that meets our exact requirements:
 
@@ -212,3 +212,37 @@ Or, if you prefer Android:
  react-native run-android
 ```
 For android verify that you have a device or emulator connected.
+
+## License
+
+Copyright (c) 2020 Nordic Energy and RavenShield developers.
+
+Licensed under the **Apache License, Version 2.0**
+
+---
+**A text quote is shown below**
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+___
+Read the full text:
+[RavenShiled Apache License 2.0](https://github.com/nordicenergy/RavenShield-Chat/blob/master/LICENSE)
+
+
+### ⭐️ Show your support
+Please ⭐️ this repository if this project helped you!
+
+
+#### Donation
+If you like this project, feel free to donate:
+* Bitcoin:  14GyqCEZXyeythb6B6Vu5DiBCMszFrBsp1
+* Litecoin: LSi7smGjLwAmihFLEtV7Lit9Mmbsds9Tin
+* Ripple: rE5DbPTbtYT6tKqfXMD8352tTpdNvFydxb
+* Tron: TFSx6BBFNdxXoJJrTEWGEekTmb1AwNEEca
+* Ethereum: 0x0A6f46F29e047EdcFdf7BF67fD1DcC418100beea
+* DAI: 0x3FcDF18672dF7079E3146C87502003fb7dB4fa38
+* Paypal: paypal.me/nordicenergy
+
